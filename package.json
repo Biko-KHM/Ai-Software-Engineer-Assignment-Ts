@@ -1,0 +1,17 @@
+{
+  "name": "ai-software-engineer-assignment-ts",
+  "version": "1.0.0",
+  "description": "AI Software Engineer Assignment - TypeScript",
+  "main": "src/httpClient.js",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc",
+    "dev": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "5.3.3",
+    "vitest": "1.2.0",
+    "@types/node": "20.11.0"
+  },
+  "type": "module"
+}
