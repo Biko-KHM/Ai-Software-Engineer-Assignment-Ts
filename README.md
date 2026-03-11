@@ -81,10 +81,10 @@ My solution now properly handles all token states:
 
 | Token State | My Logic | Result |
 |-------------|----------|---------|
-| `null` | First condition triggers | ✅ Refresh |
-| Plain object | Second condition triggers | ✅ Refresh |
-| Expired OAuth2Token | Third condition triggers | ✅ Refresh |
-| Valid OAuth2Token | All conditions false | ✅ Use existing |
+| `null` | First condition triggers |  Refresh |
+| Plain object | Second condition triggers |  Refresh |
+| Expired OAuth2Token | Third condition triggers |  Refresh |
+| Valid OAuth2Token | All conditions false |  Use existing |
 
 ## Technical Implementation Details
 
@@ -129,9 +129,9 @@ I improved the code comments to be more explanatory:
 ## Test Results
 
 All tests now pass successfully:
-- ✅ `api=true sets Authorization header when token is valid`
-- ✅ `api=true refreshes when token is missing`
-- ✅ `api=true refreshes when token is a plain object` (previously failing)
+-  `api=true sets Authorization header when token is valid`
+-  `api=true refreshes when token is missing`
+-  `api=true refreshes when token is a plain object` (previously failing)
 
 ## Engineering Approach
 
